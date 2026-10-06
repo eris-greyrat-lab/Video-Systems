@@ -98,4 +98,3 @@ cd easylive-front-admin
 npm install
 npm run dev
 ```
-# Linux 环境部署与启动完整说明
